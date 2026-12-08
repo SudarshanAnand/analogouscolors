@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" fill="none">
+  <defs>
+    <linearGradient id="bg-dark" x1="0" y1="0" x2="1200" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="55%" stop-color="#0f0f15"/>
+      <stop offset="100%" stop-color="#09090b"/>
+    </linearGradient>
+    <radialGradient id="glow-indigo" cx="85%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/>
+      <stop offset="55%" stop-color="#8b5cf6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="15%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="58%" stop-color="#e4e4e7"/>
+      <stop offset="100%" stop-color="#a5b4fc"/>
+    </linearGradient>
+    <linearGradient id="spectrum-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="25%" stop-color="#f59e0b"/>
+      <stop offset="50%" stop-color="#10b981"/>
+      <stop offset="75%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <pattern id="grid-dark" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#27272a" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="380" rx="28" fill="url(#bg-dark)"/>
+  <rect width="1200" height="380" rx="28" fill="url(#grid-dark)"/>
+  <rect width="1200" height="380" rx="28" fill="url(#glow-indigo)"/>
+  <rect width="1200" height="380" rx="28" fill="url(#glow-emerald)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="27" stroke="#27272a" stroke-width="1.5"/>
+
+  <!-- Top Eyebrow Pill -->
+  <g transform="translate(64, 52)">
+    <rect width="332" height="30" rx="15" fill="#18181b" stroke="#3f3f46" stroke-width="1"/>
+    <circle cx="18" cy="15" r="4" fill="#10b981"/>
+    <text x="32" y="19" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">ANALOGOUS DESIGN LAB · OPEN SUITE</text>
+  </g>
+
+  <!-- Authentic Quadrant Brand Mark -->
+  <g transform="translate(64, 112) scale(0.24)">
+    <path fill="#ffcf2b" d="M222.51,161.6a55.64,55.64,0,0,1-20.33-7.08c-18-10.24-30.06-25.3-34.3-45.67-5.27-25.28,1.47-47.31,19.83-65.66a69.73,69.73,0,0,1,39.1-20,51.85,51.85,0,0,1,8.08-.58q30.47-.09,60.91-.06c5.49,0,9.24,3.27,9.55,8.63.59,10.14.16,20.3.23,30.45.08,11,0,22,.05,33,0,18.59-6.39,34.62-19.3,47.92a66.2,66.2,0,0,1-37.7,19.54,18.52,18.52,0,0,1-2.79.06c-1.78-1.31-3.57,0-5.35,0-4.81.05-9.58-.84-14.39-.55C224.91,161.68,223.72,160.49,222.51,161.6Z"/>
+    <path fill="#ee3330" d="M26.08,29.63c1.57-4.84,4.52-7.09,9.45-7.09,19.46,0,38.92,0,58.38,0,16.56,0,31.14,5.6,44,15.69C153,50,162.36,65.36,165,84.33c2.68,19.31-2.47,36.74-14.51,52a68.42,68.42,0,0,1-42.22,25.58c-2.35.44-4.8.36-7.1,1.15-3,.49-6-.58-9.07-.13a66.79,66.79,0,0,1-26.42-6.59c-19.9-9.78-32.62-25.46-37.95-47a50.4,50.4,0,0,1-1.67-12.72c.69-.7.42-1.6.42-2.41q0-31.08,0-62.16C26.48,31.24,26.74,30.35,26.08,29.63Z"/>
+    <path fill="#654f9a" d="M304.87,296.9c-1.07,3.6-3.73,5.22-7.23,5.78-.73-.61-1.62-.38-2.44-.38H233.83c-.74,0-1.53-.18-2.19.37a69,69,0,0,1-39.35-15.75c-12.87-10.49-21.36-23.76-24.71-40.18-3.72-18.25-.51-35.32,9.11-51.07,10.59-17.33,26.06-28,46.07-31.9,2.54-.5,5.16-.63,7.74-.93,3.81-.37,7.61,0,11.41,0,8.62,1.06,17,2.86,24.85,6.82C287.3,180,299.66,196.57,304.3,219a18.28,18.28,0,0,1,.5,5.51v1.77Q304.84,261.6,304.87,296.9Z"/>
+    <path fill="#6dbb46" d="M92.1,162.93c3-.45,6,.62,9.07.13,28.37,2.59,47.53,17.78,58.87,43.38a50.85,50.85,0,0,1,4.58,19.15c-.19,4.7.14,9.41-.44,14.12-.27,2.19-1.12,4.38-.61,6.65-.46,4.37-2.42,8.27-3.77,12.36a41.42,41.42,0,0,1-5.89,11.17c-2.68,3.72-5.26,7.56-8.8,10.71-4,3.6-7.66,7.66-12.27,10.63a61.91,61.91,0,0,1-13.38,7c-6.28,2.13-12.63,4.12-19.34,4.48-.66-.57-1.45-.38-2.19-.38H35.8a3.31,3.31,0,0,0-2.2.34,8.91,8.91,0,0,1-7.48-7.46c.57-.6.3-1.35.39-2,.82-.76.47-1.75.47-2.64q0-28.56,0-57.13c0-.89.34-1.88-.45-2.65l0-1.55,0-2.33,0-.17A85.51,85.51,0,0,0,29,213.11V213c.67-.42.57-1,.48-1.68l0,.07c.78-.33.61-1,.59-1.63A62,62,0,0,1,44.84,185c10.36-10.9,22.85-18.07,37.74-20.87C85.73,163.54,88.91,163.22,92.1,162.93Z"/>
+  </g>
+
+  <!-- Title & Subtitle -->
+  <text x="164" y="150" fill="url(#title-grad)" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="44" font-weight="800" letter-spacing="-1">Analogous Colors</text>
+  <rect x="548" y="120" width="60" height="28" rx="9" fill="#18181b" stroke="#4f46e5" stroke-opacity="0.7"/>
+  <text x="578" y="138.5" text-anchor="middle" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="800" letter-spacing="1.2">SUITE</text>
+
+  <text x="164" y="186" fill="#a1a1aa" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="18.5" font-weight="500">Perceptual Color Science, 36-UI Simulation &amp; APCA Accessibility Metrology</text>
+
+  <!-- Right-Side Telemetry Specimen Card -->
+  <g transform="translate(836, 56)">
+    <rect width="300" height="214" rx="20" fill="#111116" stroke="#27272a" stroke-width="1.2"/>
+    <rect x="16" y="16" width="268" height="42" rx="10" fill="#09090b" stroke="#27272a"/>
+    <circle cx="34" cy="37" r="5" fill="#10b981"/>
+    <text x="48" y="41" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">APCA-W3 (0.0.98G-4g)</text>
+    <text x="270" y="41" text-anchor="end" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">Lc 94.2</text>
+
+    <!-- Swatch Preview Row -->
+    <rect x="16" y="74" width="48" height="58" rx="10" fill="#4f46e5"/>
+    <rect x="71" y="74" width="48" height="58" rx="10" fill="#7c3aed"/>
+    <rect x="126" y="74" width="48" height="58" rx="10" fill="#0ea5e9"/>
+    <rect x="181" y="74" width="48" height="58" rx="10" fill="#10b981"/>
+    <rect x="236" y="74" width="48" height="58" rx="10" fill="#f59e0b"/>
+
+    <rect x="16" y="148" width="268" height="48" rx="10" fill="#18181b"/>
+    <text x="28" y="169" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">TOKENS &amp; ENGINE</text>
+    <text x="28" y="186" fill="#f4f4f5" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">OKLCH · DTCG · Tailwind v4 · EAA 2025</text>
+  </g>
+
+  <!-- Spectrum Ribbon + Bottom Stats -->
+  <rect x="64" y="256" width="728" height="5" rx="2.5" fill="url(#spectrum-bar)" fill-opacity="0.9"/>
+  <g transform="translate(64, 294)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">
+    <rect width="176" height="36" rx="10" fill="#141419" stroke="#27272a"/>
+    <circle cx="18" cy="18" r="4" fill="#6366f1"/>
+    <text x="32" y="22" fill="#e4e4e7">38+ Web Studios</text>
+
+    <g transform="translate(190, 0)">
+      <rect width="194" height="36" rx="10" fill="#141419" stroke="#27272a"/>
+      <circle cx="18" cy="18" r="4" fill="#10b981"/>
+      <text x="32" y="22" fill="#e4e4e7">0-Egress Client Math</text>
+    </g>
+
+    <g transform="translate(398, 0)">
+      <rect width="180" height="36" rx="10" fill="#141419" stroke="#27272a"/>
+      <circle cx="18" cy="18" r="4" fill="#a855f7"/>
+      <text x="32" y="22" fill="#e4e4e7">analogouscolor.com</text>
+    </g>
+  </g>
+</svg>

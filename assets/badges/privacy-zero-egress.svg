@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="26" viewBox="0 0 244 26" role="img" aria-label="Privacy: Zero-Egress Client Math">
+  <rect x="0.5" y="0.5" width="243" height="25" rx="6" fill="#09090b" stroke="#27272a"/>
+  <path d="M68 1 H238 A5 5 0 0 1 243 6 V20 A5 5 0 0 1 238 25 H68 Z" fill="#059669"/>
+  
+  <text x="34" y="16.5" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">Privacy</text>
+  <text x="156" y="16.5" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">Zero-Egress Client Math</text>
+</svg>

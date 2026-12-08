@@ -1,0 +1,84 @@
+name: APCA & ChromaSprite Auto-Badge Bot
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  verify_and_badge:
+    if: contains(github.event.issue.title, '[Metrology]') || contains(github.event.issue.title, '[Palette]')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Compute APCA Certificate & Reply With Badges
+        uses: actions/github-script@v7
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_USER: ${{ github.event.issue.user.login }}
+        with:
+          script: |
+            const body = process.env.ISSUE_BODY || '';
+            const user = process.env.ISSUE_USER || 'community';
+            const rawMatches = body.match(/#[0-9a-fA-F]{6}\b/g) || [];
+            const hexes = [...new Set(rawMatches.map((h) => h.toUpperCase()))];
+            if (hexes.length < 2) {
+              return;
+            }
+
+            const fgHex = hexes[0];
+            const bgHex = hexes[1];
+            const res = await fetch('https://analogouscolor.com/api/audit-token', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                fgHex,
+                bgHex,
+                organization: `@${user} GitHub Specimen`,
+                domain: `github.com/${user}`,
+              }),
+            });
+
+            if (!res.ok) {
+              core.warning(`Audit API responded ${res.status}`);
+              return;
+            }
+
+            const data = await res.json();
+            if (!data?.success) return;
+
+            const lcNum = encodeURIComponent(String(data.lcScore || '75.0').replace(/[^0-9.]/g, '') || '75.0');
+            const certId = encodeURIComponent(data.certId || '');
+            const certUrl = `https://analogouscolor.com${data.certificateUrl || '/verify'}`;
+            const spriteSlug = hexes.slice(0, 5).map((h) => h.slice(1)).join('-');
+            const sealUrl = `https://analogouscolor.com/api/badge/seal.svg?lc=${lcNum}&certId=${certId}`;
+            const spriteUrl = `https://analogouscolor.com/api/badge/sprite.svg?colors=${spriteSlug}&layout=card`;
+
+            const commentBody = [
+              `### Automated Metrology & ChromaSprite Report`,
+              ``,
+              `Measured **${fgHex}** on **${bgHex}** via \`analogouscolor.com/api/audit-token\`:`,
+              ``,
+              `| Metric | Value |`,
+              `| :--- | :--- |`,
+              `| **APCA-W3 Score** | \`${data.lcScore}\` |`,
+              `| **WCAG 2.1 Ratio** | \`${data.wcagRatio}:1\` |`,
+              `| **Aging-Eye Preserved** | \`${data.agingEyeLc}\` |`,
+              `| **Status** | **${data.status}** (${data.classification}) |`,
+              `| **Certificate Record** | [${data.certId}](${certUrl}) |`,
+              ``,
+              `#### Ready-to-Paste README Badges`,
+              ``,
+              `\`\`\`markdown`,
+              `[![APCA Audited](${sealUrl})](${certUrl})`,
+              `[![ChromaSprite](${spriteUrl})](https://analogouscolor.com/generate#${spriteSlug.toLowerCase()})`,
+              `\`\`\``,
+            ].join('\n');
+
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: commentBody,
+            });

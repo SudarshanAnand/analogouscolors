@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="178" height="26" viewBox="0 0 178 26" role="img" aria-label="Facebook: Community">
+  <rect x="0.5" y="0.5" width="177" height="25" rx="6" fill="#09090b" stroke="#27272a"/>
+  <path d="M90 1 H172 A5 5 0 0 1 177 6 V20 A5 5 0 0 1 172 25 H90 Z" fill="#2563eb"/>
+  <g transform="translate(8, 6) scale(0.58)" fill="#ffffff"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z"/></g>
+  <text x="59" y="16.5" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">Facebook</text>
+  <text x="134" y="16.5" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">Community</text>
+</svg>

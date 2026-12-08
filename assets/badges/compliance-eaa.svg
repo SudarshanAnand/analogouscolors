@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="26" viewBox="0 0 256 26" role="img" aria-label="Compliance: EAA 2025 · EN 301 549">
+  <rect x="0.5" y="0.5" width="255" height="25" rx="6" fill="#09090b" stroke="#27272a"/>
+  <path d="M88 1 H250 A5 5 0 0 1 255 6 V20 A5 5 0 0 1 250 25 H88 Z" fill="#7c3aed"/>
+  
+  <text x="44" y="16.5" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">Compliance</text>
+  <text x="172" y="16.5" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">EAA 2025 · EN 301 549</text>
+</svg>

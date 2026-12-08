@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" fill="none">
+  <rect width="1200" height="220" rx="22" fill="#09090b" stroke="#27272a" stroke-width="1.5"/>
+  <text x="36" y="42" fill="#a5b4fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.6">UNIFIED DESIGN-TO-CODE ECOSYSTEM PIPELINE</text>
+
+  <!-- Bezier Signal Connectors -->
+  <path d="M 224 128 C 244 108, 250 108, 266 128" stroke="#6366f1" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M 452 128 C 472 108, 478 108, 494 128" stroke="#8b5cf6" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M 680 128 C 700 108, 706 108, 722 128" stroke="#0ea5e9" stroke-width="2" stroke-dasharray="5 5"/>
+  <path d="M 908 128 C 928 108, 934 108, 950 128" stroke="#10b981" stroke-width="2" stroke-dasharray="5 5"/>
+
+  <!-- Node 1 -->
+  <g transform="translate(36, 66)">
+    <rect width="188" height="122" rx="16" fill="#121218" stroke="#27272a"/>
+    <text x="18" y="30" fill="#818cf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">01 / INGEST</text>
+    <text x="18" y="58" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Cutout &amp; Picker</text>
+    <text x="18" y="82" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">IS-Net Alpha +</text>
+    <text x="18" y="99" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">Dominant Color Extract</text>
+  </g>
+
+  <!-- Node 2 -->
+  <g transform="translate(264, 66)">
+    <rect width="188" height="122" rx="16" fill="#121218" stroke="#27272a"/>
+    <text x="18" y="30" fill="#a78bfa" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">02 / COMPOSE</text>
+    <text x="18" y="58" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Palette Studio</text>
+    <text x="18" y="82" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">OKLCH Arc Harmonies</text>
+    <text x="18" y="99" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">+ 50-950 Shade Ramps</text>
+  </g>
+
+  <!-- Node 3 -->
+  <g transform="translate(492, 66)">
+    <rect width="188" height="122" rx="16" fill="#121218" stroke="#4f46e5" stroke-opacity="0.7"/>
+    <text x="18" y="30" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">03 / PREVIEW</text>
+    <text x="18" y="58" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">36-UI Visualizer</text>
+    <text x="18" y="82" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">Live SaaS, Mobile,</text>
+    <text x="18" y="99" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">Mood Board &amp; Daily</text>
+  </g>
+
+  <!-- Node 4 -->
+  <g transform="translate(720, 66)">
+    <rect width="188" height="122" rx="16" fill="#121218" stroke="#27272a"/>
+    <text x="18" y="30" fill="#34d399" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">04 / CERTIFY</text>
+    <text x="18" y="58" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Verify &amp; APCA</text>
+    <text x="18" y="82" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">WCAG 2.2 / APCA Lc</text>
+    <text x="18" y="99" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">+ CVD Simulation</text>
+  </g>
+
+  <!-- Node 5 -->
+  <g transform="translate(948, 66)">
+    <rect width="216" height="122" rx="16" fill="#121218" stroke="#10b981" stroke-opacity="0.7"/>
+    <text x="18" y="30" fill="#10b981" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">05 / SHIP</text>
+    <text x="18" y="58" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Tokens &amp; Cards</text>
+    <text x="18" y="82" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">DTCG JSON, Tailwind v4,</text>
+    <text x="18" y="99" fill="#a1a1aa" font-family="system-ui, -apple-system, sans-serif" font-size="12">Figma &amp; ChromaSprites</text>
+  </g>
+</svg>
